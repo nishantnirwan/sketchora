@@ -1,8 +1,13 @@
-# Sketchora - Collaborative Whiteboard
+# Sketchora - Collaborative Whiteboard 
 
 A lightweight, feature-rich whiteboard application built with **vanilla JavaScript and HTML5 Canvas** - zero dependencies, runs entirely in the browser.
 
 Inspired by tools like Excalidraw, Sketchora gives you a hand-drawn aesthetic with a clean, modern interface for sketching diagrams, wireframes, flowcharts, and freeform ideas.
+
+## 🚀 Live Preview
+
+👉 **Try Sketchora Online:**  
+[Launch Sketchora](https://nishantnirwan.github.io/sketchora/)
 
 ![Sketchora Screenshot](screenshot.png)
 
@@ -192,3 +197,8 @@ Contributions are welcome! Feel free to open issues or submit pull requests.
 ## 📄 License
 
 MIT License - see [LICENSE](LICENSE) for details.
+
+
+I want to add live preview in this readme 
+
+This one with clickable link (Don't change anything else) and give me full updated md code
