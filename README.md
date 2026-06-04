@@ -1,6 +1,6 @@
-# Sketchora — Collaborative Whiteboard
+# Sketchora - Collaborative Whiteboard
 
-A lightweight, feature-rich whiteboard application built with **vanilla JavaScript and HTML5 Canvas** — zero dependencies, runs entirely in the browser.
+A lightweight, feature-rich whiteboard application built with **vanilla JavaScript and HTML5 Canvas** - zero dependencies, runs entirely in the browser.
 
 Inspired by tools like Excalidraw, Sketchora gives you a hand-drawn aesthetic with a clean, modern interface for sketching diagrams, wireframes, flowcharts, and freeform ideas.
 
@@ -19,11 +19,11 @@ Inspired by tools like Excalidraw, Sketchora gives you a hand-drawn aesthetic wi
 | Rectangle | `R` | Draw rectangles |
 | Ellipse | `E` | Draw ellipses/circles |
 | Diamond | `D` | Draw diamond shapes |
-| Triangle | — | Draw triangles |
-| Star | — | Draw stars |
-| Hexagon | — | Draw hexagons |
-| Parallelogram | — | Draw parallelograms |
-| Cylinder | — | Draw cylinders |
+| Triangle | - | Draw triangles |
+| Star | - | Draw stars |
+| Hexagon | - | Draw hexagons |
+| Parallelogram | - | Draw parallelograms |
+| Cylinder | - | Draw cylinders |
 | Line | `L` | Draw straight lines |
 | Arrow | `A` | Draw arrows |
 | Curve | `C` | Draw quadratic bezier curves |
@@ -33,12 +33,12 @@ Inspired by tools like Excalidraw, Sketchora gives you a hand-drawn aesthetic wi
 | Laser Pointer | `P` | Temporary laser trail for presentations |
 
 ### 🎨 Style Controls
-- **Stroke color** — color picker with swatches and hex input
-- **Fill color** — with a "no fill" option
-- **Stroke width** — slider (1–20px)
-- **Opacity** — slider (10–100%)
-- **Roughness** — hand-drawn jitter level (0–10); set to 0 for clean lines
-- **Font size** — slider (10–72px) for text elements
+- **Stroke color** - color picker with swatches and hex input
+- **Fill color** - with a "no fill" option
+- **Stroke width** - slider (1–20px)
+- **Opacity** - slider (10–100%)
+- **Roughness** - hand-drawn jitter level (0–10); set to 0 for clean lines
+- **Font size** - slider (10–72px) for text elements
 
 ### 🗂️ Canvas & Navigation
 - **Infinite canvas** with pan and zoom (`Ctrl+Scroll` or pinch on touch devices)
@@ -48,27 +48,27 @@ Inspired by tools like Excalidraw, Sketchora gives you a hand-drawn aesthetic wi
 - **Light/Dark theme** toggle
 
 ### 🏗️ Element Management
-- **Undo/Redo** — `Ctrl+Z` / `Ctrl+Y` (60-step history)
-- **Select All** — `Ctrl+A`
-- **Delete** — `Delete` or `Backspace`
-- **Move selected** — Arrow keys (hold `Shift` for 10px steps)
-- **Layer ordering** — bring forward / send back
-- **Group/Ungroup** — `Ctrl+G` / `Ctrl+U`
-- **Clear canvas** — with confirmation dialog
+- **Undo/Redo** - `Ctrl+Z` / `Ctrl+Y` (60-step history)
+- **Select All** - `Ctrl+A`
+- **Delete** - `Delete` or `Backspace`
+- **Move selected** - Arrow keys (hold `Shift` for 10px steps)
+- **Layer ordering** - bring forward / send back
+- **Group/Ungroup** - `Ctrl+G` / `Ctrl+U`
+- **Clear canvas** - with confirmation dialog
 
 ### 📥 Import
-- **Images** — drag & drop or import via toolbar (PNG, JPG, etc.)
-- **PDF** — renders each page as a canvas image (powered by PDF.js CDN)
-- **JSON** — load a previously saved `.sketchora.json` drawing file
+- **Images** - drag & drop or import via toolbar (PNG, JPG, etc.)
+- **PDF** - renders each page as a canvas image (powered by PDF.js CDN)
+- **JSON** - load a previously saved `.sketchora.json` drawing file
 
 ### 📤 Export
-- **PNG** — rasterized snapshot of the canvas
-- **SVG** — vector export
-- **PDF** — via the browser's print dialog
-- **JSON** — save the full drawing state for later editing
+- **PNG** - rasterized snapshot of the canvas
+- **SVG** - vector export
+- **PDF** - via the browser's print dialog
+- **JSON** - save the full drawing state for later editing
 
 ### 💾 Auto-Save
-Drawing state is automatically persisted to `localStorage` and restored on the next visit — your work is never lost on accidental refresh.
+Drawing state is automatically persisted to `localStorage` and restored on the next visit - your work is never lost on accidental refresh.
 
 ---
 
@@ -109,7 +109,7 @@ python3 -m http.server 8080
 ```
 sketchora/
 ├── index.html      # App shell, toolbar, panels, modals
-├── style.css       # All styles — theming, layout, components
+├── style.css       # All styles - theming, layout, components
 └── script.js       # Full whiteboard engine (vanilla JS, no dependencies)
 ```
 
@@ -119,12 +119,12 @@ The engine is organized into self-contained IIFE modules:
 
 | Module | Responsibility |
 |---|---|
-| `State` | Central data store — elements, selection, camera, undo/redo, auto-save |
-| `Utils` | Geometry helpers — bounding boxes, coordinate transforms, seeded random |
-| `Rough` | Hand-drawn rendering engine — jittered lines, fills, shapes |
-| `Renderer` | Canvas draw loop — elements, selection handles, grid, lasso overlay |
+| `State` | Central data store - elements, selection, camera, undo/redo, auto-save |
+| `Utils` | Geometry helpers - bounding boxes, coordinate transforms, seeded random |
+| `Rough` | Hand-drawn rendering engine - jittered lines, fills, shapes |
+| `Renderer` | Canvas draw loop - elements, selection handles, grid, lasso overlay |
 | `Laser` | Laser pointer trail with fade animation on a separate overlay canvas |
-| `Tools` | All input handling — mouse, touch, keyboard, drawing state machine |
+| `Tools` | All input handling - mouse, touch, keyboard, drawing state machine |
 | `Exporter` | PNG, SVG, and PDF export logic |
 | `UI` | Panel bindings, color pickers, sliders, dropdowns |
 
@@ -191,4 +191,4 @@ Contributions are welcome! Feel free to open issues or submit pull requests.
 
 ## 📄 License
 
-MIT License — see [LICENSE](LICENSE) for details.
+MIT License - see [LICENSE](LICENSE) for details.
