@@ -77,7 +77,7 @@ Drawing state is automatically persisted to `localStorage` and restored on the n
 Sketchora has **no build step and no dependencies**. Just open the file.
 
 ```bash
-git clone https://github.com/your-username/sketchora.git
+git clone https://github.com/nishantnirwan/sketchora.git
 cd sketchora
 ```
 
